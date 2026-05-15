@@ -1,0 +1,28 @@
+{
+    "models": [
+        {
+            "name": "auto",
+            "order": 1,
+            "desc": "ark coding plan - default model",
+            "model": "ark-code-latest",
+            "base_url": "https://ark.cn-beijing.volces.com/api/coding",
+            "token": "sk-xxxx"
+        },
+        {
+            "name": "glm",
+            "order": 2,
+            "desc": "GLM-5.1 model",
+            "model": "glm-5.1",
+            "base_url": "https://api.example.com/glm",
+            "token": "sk-glm-xxxx"
+        },
+        {
+            "name": "doubao",
+            "order": 3,
+            "desc": "Doubao Seed 2.0 Pro",
+            "model": "doubao-seed-2.0-pro",
+            "base_url": "https://api.example.com/doubao",
+            "token": "sk-doubao-xxxx"
+        }
+    ]
+}
